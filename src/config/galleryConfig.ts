@@ -34,6 +34,14 @@ export const galleryConfig: GalleryConfig = {
 			password: "123456",
 			passwordHint: "示例密码123456",
 		},
+		{
+			id: "杭州-2026-12", // 对应 public/gallery/shanghai-2025/ 目录
+			name: "hot_z",
+			description:"这是hot_z和我在杭州的出行合照，记录了我们在杭州的美好时光。",
+			location: "杭州",
+			date: "2026-12-01",
+			tags: ["杭州", "出行", "合照"],
+		},
 	],
 
 	// 瀑布流最小列宽(px)，浏览器根据容器宽度自动计算列数，默认 240
