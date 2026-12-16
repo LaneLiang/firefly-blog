@@ -1,5 +1,5 @@
 ---
-title: 你好，这是 ccliang 的个人博客
+title: 你好，这是 lane 的个人博客
 published: 2026-12-16
 pinned: true
 description: 博客正式启用！记录建站初衷、后续内容方向，以及基于 Astro + Firefly 的写作流程。
@@ -8,7 +8,7 @@ category: 生活随笔
 slug: hello-ccliang
 ---
 
-欢迎来到 **ccliang's Blog**！
+欢迎来到 **lane's Blog**！
 
 搭一个属于自己的静态博客，把平时零散的技术笔记、踩坑记录和生活随笔集中归档，既方便自己日后检索，也希望能帮到偶然路过的朋友。
 
