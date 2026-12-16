@@ -1,7 +1,7 @@
 ---
 title: 你好，这是 lane 的个人博客
 published: 2026-12-16
-pinned: true
+pinned: false
 description: 博客正式启用！记录建站初衷、后续内容方向，以及基于 Astro + Firefly 的写作流程。
 tags: [建站, 随笔, Firefly]
 category: 生活随笔
