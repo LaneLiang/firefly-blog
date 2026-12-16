@@ -1,5 +1,5 @@
 ---
-title: 达尔闻《电源小白到实战》
+title: LDO
 published: 2026-12-16
 description: 电源学习。
 image: ../images/firefly1.avif
@@ -57,9 +57,9 @@ Lorry、白纪龙、杨帅（数字控制仿真）、达尔闻开关电源仿真
 
 ---
 
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
+![最初的电阻分压稳压](image.png)
+![电源分类](image-1.png)
+![LDO的基本介绍](image-2.png)
 
 ## 使用LDO的关键性能参数
 
@@ -73,8 +73,8 @@ tips：
 2. 压降和工作电流有很大关系，通常来说，电流越大，温度越高，压降越大
 3. 压降越小，在某些时候，可以优化效率
 
-![alt text](image-3.png)
-![alt text](image-4.png)
+![最小压降](image-3.png)
+![最小压降设计方法(尚未阅读)](image-4.png)
 
 ### 输出电流
 
@@ -89,7 +89,7 @@ tips:
   1. 电压差越大，需要消耗的功率越大，散热条件越差，能够输出的电流会快速地变小
   2. 温度升高，能够输出的电流减小
 
-![alt text](image-5.png)
+![输出电流图示](image-5.png)
 
 ### 热阻参数
 
@@ -115,7 +115,7 @@ tips：
 - 添加辅助散热能极大缓解散热压力（例如在芯片下面通过大量面积的铺铜去散热）
 - 相同型号器件的不同封装，热阻大不同
 
-![alt text](image-6.png)
+![热阻参数图示](image-6.png)
 
 ### 瞬态响应
 
@@ -123,7 +123,7 @@ tips：
 
 100ns一般是数字电源的逻辑开关速度（10M）
 
-![alt text](image-8.png)
+![瞬态响应图示](image-8.png)
 
 电源稳定性的重要参数
 
@@ -153,9 +153,9 @@ tips：
 - PSRR是非常重要的噪声抑制指标
 - 越是低频的噪声，越难抑制
 
-![alt text](image-7.png)
+![纹波/噪声图示](image-7.png)
 
-![alt text](image-9.png)
+![LDO指标赏析](image-9.png)
 
 ## 总结
 
